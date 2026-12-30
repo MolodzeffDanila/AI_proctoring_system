@@ -2,3 +2,4 @@ artifacts
 data
 OEP database
 .idea
+.env
